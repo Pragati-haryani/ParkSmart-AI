@@ -1,0 +1,5 @@
+PKLot - A robust dataset for parking lot classification.
+Almeida et al., 2015.
+DOI: 10.1016/j.eswa.2015.02.009
+https://huggingface.co/datasets/dronefreak/PKLot
+License: CC BY 4.0
