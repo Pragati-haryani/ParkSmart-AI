@@ -25,6 +25,9 @@ dashboard displays predictions and parking availability.
 - Interactive Streamlit dashboard
 - Custom CNN evaluation and performance visualization
 
+## Project Demonstration
+
+[Watch ParkSmart AI in Action](https://drive.google.com/file/d/15mkdSBQen61ua8ZulxsqHM4jJu1dCiYn/view?usp=sharing)
 ## Technology Stack
 
 - Python
