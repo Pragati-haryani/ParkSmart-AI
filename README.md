@@ -124,7 +124,7 @@ ParkSmart-AI/
 ├── loss_graph.png
 ├── confusion_matrix.png
 ├── performance_graph.png
-├── parking_detection_result.jpg
+├── parking_detection_result.jpeg
 ├── classification_report.txt
 ├── dataset_source.txt
 ├── requirements.txt
